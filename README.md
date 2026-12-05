@@ -6,7 +6,7 @@ D8 AdPurge checks every app you've downloaded, shows exactly why one looks like 
 
 ### 🌐 Website: **[digital8dreamsz.github.io/D8AdPurge](https://digital8dreamsz.github.io/D8AdPurge/)**
 
-### ⬇️ [Download D8 AdPurge v1.5 (APK)](https://github.com/Digital8Dreamsz/D8AdPurge/raw/main/D8-AdPurge-v1.5.apk)
+### ⬇️ [Download D8 AdPurge v1.4.4 (APK)](https://github.com/Digital8Dreamsz/D8AdPurge/raw/main/D8-AdPurge-v1.4.4.apk)
 
 ---
 
@@ -28,8 +28,8 @@ D8 AdPurge checks every app you've downloaded, shows exactly why one looks like 
 
 | File | What it is |
 | --- | --- |
-| `D8-AdPurge-v1.5.apk` | The Android app |
-| `D8AdPurge-v1.5-source.zip` | Full C# / .NET for Android source |
+| `D8-AdPurge-v1.4.4.apk` | The Android app (v1.4.4) |
+| `D8AdPurge-v1.5-source.zip` | Full C# / .NET for Android source (next version in progress) |
 | `index.html` | The website |
 
 ## Support
